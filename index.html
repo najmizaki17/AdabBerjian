@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#075b46">
+<title>Santuni Jiranmu | Pendidikan Islam Tingkatan 2</title>
+<style>
+:root{--green:#075b46;--green2:#0b7558;--mint:#eaf5ef;--gold:#d7ad55;--ink:#18352c;--muted:#63766e;--paper:#fbfdfb;--line:#dce9e1;--white:#fff;--red:#a83b3b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(120deg,#064b3b,#0b7558);color:white;padding:24px max(20px,calc((100% - 1120px)/2));position:relative;overflow:hidden}
+header:after{content:"";position:absolute;width:280px;height:280px;border:1px solid #ffffff35;border-radius:50%;right:5%;top:-160px;box-shadow:0 0 0 28px #ffffff0b,0 0 0 58px #ffffff08}
+.topline{font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:#dceee5}.hero{max-width:1120px;margin:auto;padding:38px 0 28px;position:relative;z-index:1}.hero h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.1;margin:10px 0;color:white}.hero p{max-width:680px;color:#e3f2e9;font-size:1.08rem}.pill{display:inline-block;border:1px solid #ffffff66;border-radius:99px;padding:5px 12px;font-size:.85rem;margin:4px 5px 0 0}
+nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 3px 14px #18352c0a}
+.navinner{max-width:1120px;margin:auto;display:flex;gap:6px;overflow:auto;padding:10px 16px}.navinner a{white-space:nowrap;text-decoration:none;color:var(--green);padding:8px 12px;border-radius:9px;font-size:.9rem;font-weight:650}.navinner a:hover,.navinner a:focus{background:var(--mint)}
+main{max-width:1120px;margin:28px auto;padding:0 18px 60px}.section{scroll-margin-top:80px;margin:26px 0 42px}.eyebrow{color:var(--green2);font-weight:750;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem}.section h2{font-size:clamp(1.5rem,3vw,2.15rem);margin:4px 0 8px;color:var(--green)}.lead{color:var(--muted);max-width:780px;margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:19px;box-shadow:0 8px 24px #153c2a08}.card h3{margin:5px 0 8px;color:var(--green)}.icon{font-size:1.65rem}.tag{display:inline-block;background:var(--mint);color:var(--green);font-size:.78rem;font-weight:700;padding:3px 9px;border-radius:30px}.gold{color:#9a6b12}.callout{background:#fff8e8;border-left:4px solid var(--gold);padding:14px 17px;border-radius:8px;margin:16px 0}.arabic{font-family:"Noto Naskh Arabic","Traditional Arabic",serif;direction:rtl;text-align:center;font-size:clamp(1.35rem,3vw,2rem);line-height:2.1;padding:15px;background:#f7faf7;border-radius:12px}
+.list{padding-left:22px}.list li{padding:4px 0}.number{display:inline-grid;place-items:center;background:var(--green);color:white;width:28px;height:28px;border-radius:50%;font-size:.85rem;margin-right:7px}
+button,.btn{border:0;background:var(--green);color:white;padding:11px 16px;border-radius:10px;font:inherit;font-weight:700;cursor:pointer}button:hover,.btn:hover{background:var(--green2)}button.secondary{background:#e9f2ec;color:var(--green)}button:disabled{opacity:.55;cursor:not-allowed}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid #cbdcd1;border-radius:9px;font:inherit;background:white;color:var(--ink)}label{display:block;font-weight:650;margin:10px 0 5px}.formrow{max-width:560px}.status{margin-top:10px;font-size:.92rem}.hidden{display:none!important}
+.lock{max-width:620px;margin:28px auto;padding:25px}.progress{height:9px;background:#e7efe9;border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:var(--gold);width:0;transition:width .3s}
+.question{padding:16px 0;border-bottom:1px solid var(--line)}.question p{font-weight:700;margin:0 0 8px}.option{display:flex;gap:9px;align-items:flex-start;padding:7px 10px;margin:5px 0;border:1px solid var(--line);border-radius:9px;font-weight:400;cursor:pointer}.option input{width:auto;margin-top:5px}.feedback{font-size:.9rem;margin-top:7px;color:var(--green2)}.matchrow{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:center;margin:10px 0}.matchrow select{min-width:0}.small{font-size:.88rem;color:var(--muted)}.checkline{display:flex;gap:10px;align-items:flex-start;margin:8px 0}.checkline input{width:auto;margin-top:6px}.score{font-size:1.4rem;font-weight:800;color:var(--green)}footer{background:#063f32;color:#e2f1e8;padding:25px;text-align:center}.toast{padding:12px;border-radius:9px;background:var(--mint);color:var(--green);margin:10px 0}
+@media(max-width:600px){.hero{padding:24px 0}.matchrow{grid-template-columns:1fr}.navinner{padding:8px}.card{padding:16px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="hero">
+  <div class="topline">Pendidikan Islam • Tingkatan 2 • Akhlak Islamiah</div>
+  <h1>Santuni Jiranmu</h1>
+  <p>Belajar memahami hak jiran, meneladani adab Rasulullah SAW dan membina kehidupan kejiranan yang aman, harmoni serta saling menghormati.</p>
+  <span class="pill">Standard Kandungan 6.8</span><span class="pill">Adab Berjiran</span>
+ </div>
+</header>
+<nav><div class="navinner">
+<a href="#utama">Utama</a><a href="#pengenalan">Maksud jiran</a><a href="#dalil">Dalil</a><a href="#rasul">Adab Rasulullah</a><a href="#kategori">Kategori jiran</a><a href="#amalan">Amalan harian</a><a href="#hikmah">Hikmah</a><a href="#penghayatan">Penghayatan</a><a href="#aktiviti">Aktiviti</a>
+</div></nav>
+
+<section id="registration" class="card lock">
+ <span class="tag">Pendaftaran murid</span><h2>Selamat datang!</h2>
+ <p>Daftar nama dan kelas sebelum memulakan pembelajaran.</p>
+ <div class="formrow">
+  <label for="studentName">Nama murid</label><input id="studentName" maxlength="100" autocomplete="name" placeholder="Masukkan nama penuh">
+  <label for="studentClass">Kelas</label><select id="studentClass"><option value="">Pilih kelas</option><option>2 Amanah</option><option>2 Bijak</option><option>2 Cemerlang</option></select>
+  <button id="registerBtn" style="margin-top:14px">Daftar dan mula belajar</button>
+  <div id="regStatus" class="status" role="status">Sila lengkapkan maklumat pendaftaran.</div>
+  <p class="small">Pendaftaran dan markah kuiz akan disimpan ke Google Sheets apabila sambungan Web App aktif.</p>
+ </div>
+</section>
+
+<main id="learning" class="hidden">
+<section id="utama" class="section">
+ <div class="eyebrow">01 • Pengenalan pembelajaran</div><h2>Adab Berjiran</h2>
+ <p id="welcome" class="lead"></p>
+ <div class="card"><h3>Hasil pembelajaran</h3><p>Pada akhir pembelajaran, murid dapat:</p>
+ <ol class="list">
+ <li>Menghuraikan maksud jiran dari segi bahasa dan istilah.</li><li>Menghuraikan dalil naqli tentang galakan menghormati jiran.</li><li>Menjelaskan sekurang-kurangnya tiga contoh adab berjiran Rasulullah SAW.</li><li>Menyatakan tiga kategori jiran dalam Islam.</li><li>Menjelaskan hak dan kewajipan terhadap tiga kategori jiran.</li><li>Menjelaskan kewajipan berjiran dalam kehidupan harian.</li><li>Menerangkan hikmah mengamalkan adab berjiran.</li><li>Menerangkan cara memuliakan jiran dengan beradab dan istiqamah.</li></ol></div>
+</section>
+
+<section id="pengenalan" class="section">
+ <div class="eyebrow">02 • Standard Pembelajaran 6.8.1</div><h2>Apakah maksud jiran?</h2><p class="lead">Jiran ialah orang yang berada di sekeliling dan tinggal berdekatan dengan kita.</p>
+ <div class="grid">
+  <article class="card"><div class="icon">🏘️</div><h3>Maksud dari segi bahasa</h3><p>Orang yang berada di sekeliling.</p></article>
+  <article class="card"><div class="icon">📍</div><h3>Maksud dari segi istilah</h3><p>Orang yang tinggal berdekatan sehingga 40 buah rumah dari setiap penjuru.</p></article>
+ </div>
+</section>
+
+<section id="dalil" class="section">
+ <div class="eyebrow">03 • Standard Pembelajaran 6.8.2</div><h2>Dalil naqli: Galakan menghormati jiran</h2>
+ <div class="card"><span class="tag">Surah al-Nisa' • Ayat 36</span>
+ <p class="arabic" lang="ar">وَاعْبُدُوا اللَّهَ وَلَا تُشْرِكُوا بِهِ شَيْئًا ۖ وَبِالْوَالِدَيْنِ إِحْسَانًا وَبِذِي الْقُرْبَىٰ وَالْيَتَامَىٰ وَالْمَسَاكِينِ وَالْجَارِ ذِي الْقُرْبَىٰ وَالْجَارِ الْجُنُبِ</p>
+ <p><strong>Maksud ringkas bahagian berkaitan:</strong> Hendaklah berbuat baik kepada ibu bapa, kaum kerabat, anak yatim, orang miskin, jiran yang dekat dan jiran yang jauh.</p>
+ <p class="small">Petikan ini ialah bahagian ayat yang berkaitan dengan jiran. Rujukan ayat dalam bahan pembelajaran ialah Surah al-Nisa', ayat 36.</p></div>
+ <div class="callout"><strong>Nota semakan bahan:</strong> Bahan asal turut menyebut Surah al-Nisa' ayat 63. Ayat yang mengandungi perintah berbuat baik kepada jiran ialah Surah al-Nisa' ayat 36. Pastikan guru menyemak mushaf/rujukan tafsir yang digunakan sebelum pengajaran.</div>
+</section>
+
+<section id="rasul" class="section">
+ <div class="eyebrow">04 • Standard Pembelajaran 6.8.3</div><h2>Adab berjiran Rasulullah SAW</h2>
+ <div class="card"><div class="arabic" lang="ar">عَنْ أَبِي هُرَيْرَةَ أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ:<br>مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلَا يُؤْذِي جَارَهُ</div>
+ <p><strong>Maksud:</strong> Sesiapa yang beriman dengan Allah dan hari kiamat, maka janganlah menyakiti jirannya.</p><p class="small">Riwayat: Muttafaq 'Alaih.</p></div>
+ <div class="grid" style="margin-top:15px">
+  <article class="card"><div class="icon">🤝</div><h3>1. Berbuat baik kepada semua jiran</h3><p>Melayan jiran dengan baik walaupun bukan Islam.</p></article>
+  <article class="card"><div class="icon">🚪</div><h3>2. Menjaga privasi</h3><p>Meminta tetamu memberi salam di sisi pintu supaya tidak ternampak aib di dalam rumah.</p></article>
+  <article class="card"><div class="icon">🍲</div><h3>3. Berkongsi makanan</h3><p>Menyuruh Abu Zar membanyakkan kuah ketika memasak untuk diberikan kepada jiran.</p></article>
+  <article class="card"><div class="icon">🏡</div><h3>4. Mengutamakan jiran</h3><p>Memberikan keutamaan kepada jiran dalam urusan jual beli dengan menawarkan kepadanya terlebih dahulu.</p></article>
+  <article class="card"><div class="icon">🎁</div><h3>5. Memberi hadiah</h3><p>Memberikan hadiah dan makanan kepada jiran.</p></article>
+ </div>
+</section>
+
+<section id="kategori" class="section">
+ <div class="eyebrow">05 • Standard Pembelajaran 6.8.4</div><h2>Kategori, hak dan kewajipan jiran</h2>
+ <p class="lead">Dalam bahan pembelajaran ini, jiran dibahagikan kepada tiga kategori.</p>
+ <div class="grid">
+  <article class="card"><div class="icon">🕌</div><h3>Muslim dan kerabat</h3><span class="tag">3 hak</span><ul class="list"><li>Hak sebagai Muslim.</li><li>Hak sebagai kerabat.</li><li>Hak sebagai jiran.</li></ul><p><strong>Kewajipan:</strong> Memberikan ketenangan, keselesaan dan keselamatan, contohnya tidak mengganggu dengan suara yang tidak sesuai.</p></article>
+  <article class="card"><div class="icon">🤲</div><h3>Muslim bukan kerabat</h3><span class="tag">2 hak</span><ul class="list"><li>Hak sebagai Muslim.</li><li>Hak sebagai jiran.</li></ul><p><strong>Kewajipan:</strong> Memberikan nasihat, mengajak melakukan perkara baik dan mencegah perkara mungkar.</p></article>
+  <article class="card"><div class="icon">🌏</div><h3>Bukan Islam</h3><span class="tag">1 hak</span><ul class="list"><li>Hak sebagai jiran.</li></ul><p><strong>Kewajipan:</strong> Mengambil berat terhadap penderitaan jiran, tidak melihat aurat jiran dan menjaga rumah jiran ketika ketiadaannya.</p></article>
+ </div>
+</section>
+
+<section id="amalan" class="section">
+ <div class="eyebrow">06 • Amalan dalam kehidupan harian</div><h2>11 kewajipan berjiran</h2><p class="lead">Pilih kad untuk menandakan amalan yang sudah kamu fahami dan boleh praktikkan.</p>
+ <div class="grid" id="dailyGrid">
+  <article class="card"><h3>1. Bertanya khabar</h3><p>Mengambil tahu keadaan jiran.</p></article><article class="card"><h3>2. Menggembirakan jiran</h3><p>Mengucapkan tahniah apabila jiran mendapat nikmat.</p></article>
+  <article class="card"><h3>3. Berbuat baik</h3><p>Tidak menyakiti jiran.</p></article><article class="card"><h3>4. Menjaga harta</h3><p>Menjaga harta benda jiran dan meminta izin jika hendak menggunakannya.</p></article>
+  <article class="card"><h3>5. Saling memberi hadiah</h3><p>Mengeratkan hubungan melalui pemberian.</p></article><article class="card"><h3>6. Menghormati</h3><p>Menghormati antara satu sama lain.</p></article>
+  <article class="card"><h3>7. Tidak berhasad dengki</h3><p>Tidak iri hati dengan kelebihan jiran.</p></article><article class="card"><h3>8. Berbicara mengikut keperluan</h3><p>Menjaga tutur kata dan kesesuaian perbualan.</p></article>
+  <article class="card"><h3>9. Menjaga maruah</h3><p>Tidak membuka aib antara satu sama lain.</p></article><article class="card"><h3>10. Menjamin keselesaan</h3><p>Memastikan jiran sentiasa selesa dan aman.</p></article>
+  <article class="card"><h3>11. Bersimpati</h3><p>Melahirkan simpati terhadap kesusahan jiran.</p></article>
+ </div>
+</section>
+
+<section id="hikmah" class="section">
+ <div class="eyebrow">07 • Standard Pembelajaran 6.8.5</div><h2>Hikmah mengamalkan adab berjiran</h2>
+ <div class="grid">
+  <article class="card"><div class="icon">🕊️</div><h3>1. Hidup aman dan damai</h3><p>Setiap orang melaksanakan tanggungjawab. Contohnya, membantu jiran ketika diperlukan.</p></article>
+  <article class="card"><div class="icon">🛡️</div><h3>2. Maruah diri dan keluarga terjaga</h3><p>Tidak ada sifat bersangka buruk antara jiran tetangga.</p></article>
+  <article class="card"><div class="icon">🏠</div><h3>3. Berasa selamat dan selesa</h3><p>Saling menghormati dan menjaga keselamatan, contohnya rondaan berkala secara bergilir-gilir.</p></article>
+  <article class="card"><div class="icon">🌱</div><h3>4. Kemungkaran mudah dicegah</h3><p>Hubungan silaturahim antara jiran semakin kukuh.</p></article>
+  <article class="card"><div class="icon">🫶</div><h3>5. Masyarakat bersatu padu</h3><p>Melahirkan sikap hormat-menghormati; orang tua dihormati dan orang muda disayangi.</p></article>
+  <article class="card"><div class="icon">☀️</div><h3>6. Keamanan dan keharmonian</h3><p>Semua memahami tanggungjawab, bertanya khabar dan tidak menyebarkan fitnah.</p></article>
+ </div>
+</section>
+
+<section id="penghayatan" class="section">
+ <div class="eyebrow">08 • Standard Pembelajaran 6.8.6</div><h2>Memuliakan jiran secara istiqamah</h2><p class="lead">Tandakan amalan yang telah atau akan kamu lakukan. Senarai ini ialah cadangan penghayatan berdasarkan isi pembelajaran.</p>
+ <div class="card" id="practiceCard">
+  <label class="checkline"><input type="checkbox"> Bertanya khabar jiran.</label><label class="checkline"><input type="checkbox"> Memberikan hadiah dan makanan.</label>
+  <label class="checkline"><input type="checkbox"> Membantu jiran ketika kesusahan.</label><label class="checkline"><input type="checkbox"> Tidak menyakiti hati jiran.</label>
+  <label class="checkline"><input type="checkbox"> Menjaga keselamatan dan harta benda jiran.</label><label class="checkline"><input type="checkbox"> Menghormati jiran tanpa mengira agama.</label>
+  <label class="checkline"><input type="checkbox"> Menjaga maruah dan aib jiran.</label><label class="checkline"><input type="checkbox"> Mengamalkan sikap prihatin dan saling menghormati.</label>
+  <div class="progress"><span id="practiceProgress"></span></div><p id="practiceCount" class="small">0 daripada 8 amalan ditandakan.</p>
+ </div>
+</section>
+
+<section id="aktiviti" class="section">
+ <div class="eyebrow">09 • Pengukuhan pembelajaran</div><h2>Aktiviti interaktif</h2><p class="lead">Selesaikan semua aktiviti untuk menguji kefahaman. Jawapan dan penerangan hanya dipaparkan selepas dihantar.</p>
+ <div class="card" id="quiz">
+  <h3>Aktiviti 1: Kuiz objektif</h3><div class="progress"><span id="quizProgress"></span></div><div id="quizQuestions"></div>
+  <button id="submitQuiz">Hantar jawapan kuiz</button><div id="quizResult" class="status" aria-live="polite"></div>
+ </div>
+ <div class="card" style="margin-top:16px" id="matching">
+  <h3>Aktiviti 2: Aktiviti padanan</h3><p>Padankan pernyataan di sebelah kiri dengan jawapan yang betul.</p><div id="matchRows"></div>
+  <button id="submitMatch">Semak padanan</button><div id="matchResult" class="status" aria-live="polite"></div>
+ </div>
+ <div class="card" style="margin-top:16px" id="truefalse">
+  <h3>Aktiviti 3: Betul atau salah</h3><div id="tfQuestions"></div><button id="submitTF">Semak jawapan</button><div id="tfResult" class="status" aria-live="polite"></div>
+ </div>
+ <div class="card" style="margin-top:16px" id="kbat">
+  <h3>Aktiviti 4: Soalan KBAT</h3>
+  <div class="question"><p>1. Jiran sebelah rumah kamu sedang sakit dan memerlukan bantuan. Apakah tindakan yang sepatutnya kamu lakukan?</p><textarea rows="3" placeholder="Tulis jawapan kamu..."></textarea><button class="secondary reveal" type="button">Lihat cadangan jawapan</button><p class="feedback hidden">Cadangan: Bertanya khabar, menawarkan bantuan yang sesuai, membantu mengikut kemampuan dan memastikan jiran tidak berasa terabai.</p></div>
+  <div class="question"><p>2. Jiran kamu bukan beragama Islam. Bagaimanakah kamu boleh menunjukkan adab berjiran yang baik terhadapnya?</p><textarea rows="3" placeholder="Tulis jawapan kamu..."></textarea><button class="secondary reveal" type="button">Lihat cadangan jawapan</button><p class="feedback hidden">Cadangan: Menghormatinya, berbuat baik, mengambil berat ketika kesusahan, menjaga privasi serta tidak menyakitinya tanpa mengira agama.</p></div>
+  <div class="question"><p>3. Jiran kamu sering membuat bising sehingga mengganggu ketenteraman keluarga. Bagaimanakah kamu menyelesaikan masalah tersebut mengikut adab Islam?</p><textarea rows="3" placeholder="Tulis jawapan kamu..."></textarea><button class="secondary reveal" type="button">Lihat cadangan jawapan</button><p class="feedback hidden">Cadangan: Berbincang secara sopan pada masa yang sesuai, menjelaskan kesannya dengan baik dan mencari penyelesaian tanpa menghina atau membalas dengan gangguan.</p></div>
+ </div>
+ <div class="card" style="margin-top:16px"><h3>Rekod pencapaian</h3><p>Markah kuiz objektif akan direkodkan selepas murid menghantar jawapan.</p><p id="finalScore" class="score">Markah: belum diperoleh</p><p class="small">Aktiviti padanan dan betul/salah memberikan maklum balas latihan, manakala markah rasmi yang disimpan ialah markah kuiz 10 soalan.</p></div>
+</section>
+</main>
+<footer><strong>Santuni Jiranmu</strong><br><span class="small" style="color:#d7e8df">Pendidikan Islam Tingkatan 2 • Akhlak Islamiah</span></footer>
+
+<script>
+/* Tetapan: masukkan URL Web App Google Apps Script selepas deployment. */
+const GAS_URL = "https://script.google.com/macros/s/AKfycbxv30UNg4ukzUZj2pw5iNZBAVMzx4E_2vUIKoZJFnDdI21x_lZh19t_VaNsIChxgWsJ/exec";
+let student = null, quizMark = null;
+const $ = id => document.getElementById(id);
+function setStatus(id,msg,ok=false){$(id).textContent=msg;$(id).style.color=ok?"#08734f":"#a83b3b";}
+async function postToSheet(payload){
+ if(!GAS_URL.startsWith("https://script.google.com/")) throw new Error("URL Google Apps Script belum ditetapkan.");
+ // text/plain mengelakkan preflight CORS bagi permintaan ringkas.
+ const response = await fetch(GAS_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload),redirect:"follow"});
+ let data;
+ try { data = await response.json(); }
+ catch (_) { throw new Error("Respons bukan JSON. Semak URL Web App dan deployment Google Apps Script."); }
+ if(!response.ok) throw new Error("Pelayan memberi status HTTP " + response.status + ".");
+ if(!data || data.success!==true) throw new Error(data?.message || "Rekod tidak berjaya disimpan.");
+ return data;
+}
+$("registerBtn").addEventListener("click",async()=>{
+ const name=$("studentName").value.trim(), cls=$("studentClass").value;
+ if(name.length<2 || !cls){setStatus("regStatus","Sila masukkan nama yang sah dan pilih kelas.");return;}
+ $("registerBtn").disabled=true;setStatus("regStatus","Sedang menyimpan pendaftaran...");
+ const sessionId=(crypto.randomUUID?crypto.randomUUID():Date.now()+"-"+Math.random().toString(16).slice(2));
+ try{
+  const result=await postToSheet({action:"register",sessionId,name,studentClass:cls});
+  student={sessionId,name,studentClass:cls};
+  $("registration").classList.add("hidden");$("learning").classList.remove("hidden");
+  $("welcome").textContent=`Selamat belajar, ${name} dari kelas ${cls}. Terokai setiap bahagian dan jawab aktiviti yang disediakan.`;
+  window.scrollTo({top:0,behavior:"smooth"});
+ }catch(e){setStatus("regStatus","Pendaftaran gagal: "+e.message+" Sila cuba semula atau hubungi guru.");}
+ finally{$("registerBtn").disabled=false;}
+});
+
+const quizData=[
+ {q:"Apakah maksud jiran dari segi bahasa?",o:["Orang yang berada di sekeliling","Orang yang tinggal di negeri lain","Ahli keluarga sahaja","Orang yang bekerja bersama"],a:0,e:"Maksud jiran dari segi bahasa ialah orang yang berada di sekeliling."},
+ {q:"Menurut bahan pembelajaran, maksud jiran dari segi istilah ialah orang yang tinggal berdekatan sehingga...",o:["10 buah rumah","20 buah rumah","40 buah rumah dari setiap penjuru","100 buah rumah"],a:2,e:"Bahan menyatakan sehingga 40 buah rumah dari setiap penjuru."},
+ {q:"Surah manakah yang mengandungi perintah berbuat baik kepada jiran dalam ayat 36?",o:["Al-Fatihah","Al-Nisa'","Al-Kafirun","Al-Ikhlas"],a:1,e:"Rujukan yang digunakan ialah Surah al-Nisa', ayat 36."},
+ {q:"Apakah maksud hadis “فَلَا يُؤْذِي جَارَهُ”?",o:["Jangan menyakiti jirannya","Jangan menziarahi jirannya","Jangan memberi hadiah","Jangan bercakap dengan jiran"],a:0,e:"Hadis tersebut melarang seseorang menyakiti jirannya."},
+ {q:"Apakah contoh adab Rasulullah SAW berkaitan makanan?",o:["Menyimpan semua makanan","Membanyakkan kuah untuk diberikan kepada jiran","Melarang jiran makan bersama","Mengutamakan diri sendiri"],a:1,e:"Baginda menyuruh Abu Zar membanyakkan kuah untuk diberikan kepada jiran."},
+ {q:"Berapakah hak bagi jiran Muslim yang juga kerabat?",o:["Satu","Dua","Tiga","Empat"],a:2,e:"Mereka mempunyai hak sebagai Muslim, kerabat dan jiran."},
+ {q:"Apakah hak jiran bukan Islam menurut pembahagian dalam bahan?",o:["Hak sebagai kerabat","Hak sebagai Muslim","Hak sebagai jiran","Tiada hak"],a:2,e:"Bahan menyatakan jiran bukan Islam mempunyai hak sebagai jiran."},
+ {q:"Yang manakah kewajipan terhadap jiran Muslim bukan kerabat?",o:["Membiarkan kemungkaran","Memberikan nasihat dan mengajak kepada kebaikan","Menyebarkan aib","Mengganggu ketenteraman"],a:1,e:"Kewajipannya termasuk memberi nasihat, mengajak kepada kebaikan dan mencegah kemungkaran."},
+ {q:"Yang manakah hikmah mengamalkan adab berjiran?",o:["Hubungan menjadi renggang","Masyarakat berpecah","Hidup aman dan damai","Mudah timbul fitnah"],a:2,e:"Adab berjiran membantu mewujudkan kehidupan aman dan damai."},
+ {q:"Apakah contoh istiqamah memuliakan jiran?",o:["Mengabaikan jiran","Membantu jiran ketika kesusahan","Membuka aib jiran","Berhasad dengki"],a:1,e:"Membantu jiran ketika kesusahan ialah amalan memuliakan jiran."}
+];
+function renderQuiz(){
+ $("quizQuestions").innerHTML=quizData.map((q,i)=>`<div class="question"><p>${i+1}. ${q.q}</p>${q.o.map((v,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}"><span>${String.fromCharCode(65+j)}. ${v}</span></label>`).join("")}<div class="feedback hidden" id="qfb${i}"></div></div>`).join("");
+ $("quizQuestions").addEventListener("change",()=>{const n=quizData.filter((_,i)=>document.querySelector(`input[name=q${i}]:checked`)).length;$("quizProgress").style.width=(n*10)+"%";});
+}
+$("submitQuiz").addEventListener("click",async()=>{
+ if(quizMark!==null)return;
+ const answers=quizData.map((_,i)=>document.querySelector(`input[name=q${i}]:checked`));
+ if(answers.some(a=>!a)){ $("quizResult").textContent="Sila jawab kesemua 10 soalan sebelum menghantar.";return;}
+ let score=0;
+ quizData.forEach((q,i)=>{const chosen=Number(answers[i].value),correct=chosen===q.a;if(correct)score++;const fb=$("qfb"+i);fb.textContent=(correct?"Betul. ":"Belum tepat. ")+q.e;fb.classList.remove("hidden");});
+ quizMark=score*10;$("finalScore").textContent=`Markah: ${quizMark}/100`;$("quizResult").textContent=`Kamu memperoleh ${score} daripada 10 jawapan betul (${quizMark}/100).`;
+ $("submitQuiz").disabled=true;document.querySelectorAll('#quiz input').forEach(x=>x.disabled=true);
+ try{await postToSheet({action:"updateScore",sessionId:student.sessionId,mark:quizMark});$("quizResult").textContent+= " Markah berjaya direkodkan.";}
+ catch(e){$("quizResult").textContent+= " Namun rekod markah gagal dihantar: "+e.message+" Sila maklumkan kepada guru.";}
+});
+renderQuiz();
+
+const matchData=[
+ ["Jiran dari segi bahasa","Orang yang berada di sekeliling"],
+ ["Muslim dan kerabat","Tiga hak"],
+ ["Muslim bukan kerabat","Dua hak"],
+ ["Bukan Islam","Satu hak"],
+ ["Hidup aman dan damai","Membantu jiran ketika diperlukan"],
+ ["Maruah diri dan keluarga terjaga","Tidak bersangka buruk"],
+ ["Membanyakkan kuah","Berkongsi makanan dengan jiran"],
+ ["Menjaga privasi","Tetamu memberi salam di sisi pintu"]
+];
+const matchOptions=["Pilih jawapan","Orang yang berada di sekeliling","Tiga hak","Dua hak","Satu hak","Membantu jiran ketika diperlukan","Tidak bersangka buruk","Berkongsi makanan dengan jiran","Tetamu memberi salam di sisi pintu"];
+$("matchRows").innerHTML=matchData.map((m,i)=>`<div class="matchrow"><strong>${m[0]}</strong><select data-match="${i}">${matchOptions.map((v,j)=>`<option value="${j-1}">${v}</option>`).join("")}</select></div>`).join("");
+$("submitMatch").addEventListener("click",()=>{const sels=[...document.querySelectorAll("[data-match]")];if(sels.some(s=>s.value==="-1")){$("matchResult").textContent="Sila lengkapkan semua padanan.";return;}let n=0;sels.forEach((s,i)=>{if(matchData[i][1]===matchOptions[Number(s.value)+1])n++;});$("matchResult").textContent=`Skor latihan: ${n}/${matchData.length}. ${n===matchData.length?"Cemerlang!":"Teliti semula bahagian pembelajaran dan cuba lagi."}`;});
+const tfData=[
+ ["Jiran dari segi bahasa ialah orang yang berada di sekeliling.",true],
+ ["Jiran Muslim dan kerabat mempunyai satu hak sahaja.",false],
+ ["Kita boleh menyakiti jiran jika mereka berbeza agama.",false],
+ ["Antara kewajipan berjiran ialah menjaga harta benda jiran.",true],
+ ["Rasulullah SAW mengajar umatnya berkongsi makanan dengan jiran.",true],
+ ["Adab berjiran boleh membantu mewujudkan keamanan.",true]
+];
+$("tfQuestions").innerHTML=tfData.map((q,i)=>`<div class="question"><p>${i+1}. ${q[0]}</p><label class="option"><input type="radio" name="tf${i}" value="true">Betul</label><label class="option"><input type="radio" name="tf${i}" value="false">Salah</label><div id="tfb${i}" class="feedback hidden"></div></div>`).join("");
+$("submitTF").addEventListener("click",()=>{const ans=tfData.map((_,i)=>document.querySelector(`input[name=tf${i}]:checked`));if(ans.some(a=>!a)){$("tfResult").textContent="Sila jawab semua pernyataan.";return;}let n=0;tfData.forEach((q,i)=>{const ok=(ans[i].value==="true")===q[1];if(ok)n++;$("tfb"+i).textContent=ok?"Betul.":"Jawapan yang tepat: "+(q[1]?"Betul.":"Salah.");$("tfb"+i).classList.remove("hidden");});$("tfResult").textContent=`Skor latihan: ${n}/${tfData.length}.`;});
+document.querySelectorAll(".reveal").forEach(btn=>btn.addEventListener("click",()=>{btn.nextElementSibling.classList.remove("hidden");btn.disabled=true;}));
+const practiceChecks=[...document.querySelectorAll("#practiceCard input")];
+practiceChecks.forEach(c=>c.addEventListener("change",()=>{const n=practiceChecks.filter(x=>x.checked).length;$("practiceProgress").style.width=(n/practiceChecks.length*100)+"%";$("practiceCount").textContent=`${n} daripada ${practiceChecks.length} amalan ditandakan.`;}));
+</script>
+</body>
+</html>
